@@ -64,8 +64,8 @@ graph TD
     User[User / Browser] -->|HTTP Requests| WebApp[Node.js Web App]
     WebApp -->|Fabric SDK| Gateway[Fabric Gateway]
     Gateway -->|gRPC| Peer[Peer Node]
-    Peer -->|Execute| CC[Chaincode (Smart Contract)]
-    CC -->|Read/Write| Ledger[Ledger (World State + Blockchain)]
+    Peer -->|Execute| CC[Chaincode - Smart Contract]
+    CC -->|Read/Write| Ledger[Ledger - World State + Blockchain]
     Peer -->|Events| WebApp
     
     subgraph "Hyperledger Fabric Network"
