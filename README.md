@@ -102,6 +102,45 @@ sequenceDiagram
     WebApp-->>User: Redirect to Login
 ```
 
+## Documentation
+
+This project includes comprehensive system design documentation:
+
+- **[SYSTEM_DESIGN.md](./SYSTEM_DESIGN.md)**: Complete system design with flow diagrams, sequence diagrams, architecture, and industry-standard enhancements
+- **[ARCHITECTURE_OVERVIEW.md](./ARCHITECTURE_OVERVIEW.md)**: Quick reference guide for network topology, components, and data flows
+- **[CA_AND_ORGANIZATION_GUIDE.md](./CA_AND_ORGANIZATION_GUIDE.md)**: Detailed guide on Certificate Authority setup, organization structure, and MSP configuration
+- **[IMPLEMENTATION_ROADMAP.md](./IMPLEMENTATION_ROADMAP.md)**: Step-by-step roadmap for implementing production-ready features
+
+### Key Documentation Highlights
+
+#### System Architecture
+- Hyperledger Fabric network architecture
+- Multi-organization setup
+- Certificate Authority (CA) design
+- Orderer configuration (Solo/Raft)
+- Channel and chaincode deployment
+
+#### Flow Diagrams
+- Product lifecycle flow
+- Order processing flow
+- User registration and authentication
+- Product verification workflow
+- Tracking and traceability
+
+#### Sequence Diagrams
+- Product creation and verification
+- Order placement and processing
+- User registration and enrollment
+- Multi-organization transaction endorsement
+- Channel creation and chaincode deployment
+
+#### Industry-Standard Features
+- Multi-channel architecture
+- Private data collections
+- IoT integration
+- Supply chain finance
+- Quality assurance and compliance
+
 ## Project Structure
 
 - **`network/`**: Contains Fabric network configuration (Docker Compose, crypto-config, etc.).
@@ -111,3 +150,7 @@ sequenceDiagram
     - **`routes/`**: Express routes for different actors.
     - **`views/`**: Handlebars templates for the UI.
     - **`public/`**: Static assets (CSS, JS, Images).
+- **`SYSTEM_DESIGN.md`**: Comprehensive system design documentation
+- **`ARCHITECTURE_OVERVIEW.md`**: Architecture quick reference
+- **`CA_AND_ORGANIZATION_GUIDE.md`**: CA and organization configuration guide
+- **`IMPLEMENTATION_ROADMAP.md`**: Implementation roadmap and best practices
