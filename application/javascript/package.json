@@ -28,7 +28,7 @@
         "express-validator": "^2.20.5",
         "fabric-ca-client": "~1.4.0",
         "fabric-network": "~2.2.20",
-        "hbs": "~3.1.0",
+        "hbs": "~4.4.0",
         "mongoose": "^4.4.16",
         "morgan": "^1.9.1",
         "muller": "^1.1.0",
@@ -41,7 +41,7 @@
     "devDependencies": {
         "chai": "^4.2.0",
         "eslint": "^5.9.0",
-        "mocha": "^5.2.0",
+        "mocha": "^12.0.3",
         "nyc": "^13.1.0",
         "sinon": "^7.1.1",
         "sinon-chai": "^3.3.0"
