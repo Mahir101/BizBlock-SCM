@@ -28,7 +28,7 @@
         "express-validator": "^2.20.5",
         "fabric-ca-client": "~1.4.0",
         "fabric-network": "~1.4.0",
-        "hbs": "~3.1.0",
+        "hbs": "~4.4.0",
         "mongoose": "^4.4.16",
         "morgan": "^1.9.1",
         "muller": "^1.1.0",
