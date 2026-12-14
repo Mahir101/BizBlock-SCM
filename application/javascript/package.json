@@ -23,7 +23,7 @@
         "csurf": "^1.8.3",
         "debug": "~2.6.9",
         "express": "^4.22.3",
-        "express-handlebars": "^3.0.0",
+        "express-handlebars": "^5.3.1",
         "express-session": "^1.13.0",
         "express-validator": "^2.20.5",
         "fabric-ca-client": "~2.2.20",
